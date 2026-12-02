@@ -1,24 +1,74 @@
 {
   "meetings": [
     {
-      "title": "12/1/26City Council Meeting - Dec 01, 2026",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1295",
-      "date": "2026-11-27",
-      "clip_id": null,
-      "guid": "9fbfe630-e952-4b80-b31f-fdeca0d6e4dc",
-      "description": "The agenda for 12/1/26City Council Meeting dated Tuesday, 01 December 2026 has been published. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1295",
+      "title": "Test Meeting New Event - Dec 01, 2026",
+      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1361",
+      "date": "2026-12-01",
+      "clip_id": "1361",
+      "guid": "1c0e61ca-f122-48de-a840-71808f6e6a00",
+      "description": "The agenda for Test Meeting New Event dated Tuesday, 01 December 2026 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1361",
       "items": [
         {
           "num": "",
-          "title": "The agenda for 12/1/26City Council Meeting dated Tuesday, 01 December 2026  has been published. Access it here:"
+          "title": "The agenda for Test Meeting New Event dated Tuesday, 01 December 2026  has been archived. Access it here:"
         },
         {
           "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1295"
+          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1361"
         }
       ],
       "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1295"
+        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1361"
+      ],
+      "feed_type": "agenda",
+      "has_minutes": false,
+      "minutes_link": null,
+      "minutes_title": null
+    },
+    {
+      "title": "12/1/26City Council Meeting - Dec 01, 2026",
+      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1362",
+      "date": "2026-12-01",
+      "clip_id": "1362",
+      "guid": "171bad8d-514e-45b0-8f19-b801a9eafa00",
+      "description": "The agenda for 12/1/26City Council Meeting dated Tuesday, 01 December 2026 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1362",
+      "items": [
+        {
+          "num": "",
+          "title": "The agenda for 12/1/26City Council Meeting dated Tuesday, 01 December 2026  has been archived. Access it here:"
+        },
+        {
+          "num": "",
+          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1362"
+        }
+      ],
+      "doc_urls": [
+        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1362"
+      ],
+      "feed_type": "agenda",
+      "has_minutes": false,
+      "minutes_link": null,
+      "minutes_title": null
+    },
+    {
+      "title": "Bidwell Park and Playground Commission - Nov 30, 2026",
+      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1360",
+      "date": "2026-11-30",
+      "clip_id": "1360",
+      "guid": "c9267f0d-33b4-40d7-b994-3c672708e105",
+      "description": "The agenda for Bidwell Park and Playground Commission dated Monday, 30 November 2026 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1360",
+      "items": [
+        {
+          "num": "",
+          "title": "The agenda for Bidwell Park and Playground Commission dated Monday, 30 November 2026  has been archived. Access it here:"
+        },
+        {
+          "num": "",
+          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1360"
+        }
+      ],
+      "doc_urls": [
+        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1360"
       ],
       "feed_type": "agenda",
       "has_minutes": false,
@@ -44,31 +94,6 @@
       ],
       "doc_urls": [
         "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1094"
-      ],
-      "feed_type": "agenda",
-      "has_minutes": false,
-      "minutes_link": null,
-      "minutes_title": null
-    },
-    {
-      "title": "Bidwell Park and Playground Commission - Nov 30, 2026",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1253",
-      "date": "2026-11-24",
-      "clip_id": null,
-      "guid": "4d461391-6d19-4f47-8a87-461238f5e861",
-      "description": "The agenda for Bidwell Park and Playground Commission dated Monday, 30 November 2026 has been published. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1253",
-      "items": [
-        {
-          "num": "",
-          "title": "The agenda for Bidwell Park and Playground Commission dated Monday, 30 November 2026  has been published. Access it here:"
-        },
-        {
-          "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1253"
-        }
-      ],
-      "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1253"
       ],
       "feed_type": "agenda",
       "has_minutes": false,
@@ -2551,81 +2576,51 @@
     },
     {
       "title": "4/16/24 City Council - Apr 16, 2024",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1160",
+      "link": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1160",
       "date": "2024-04-16",
       "clip_id": "1160",
       "guid": "98c05cc2-fb0b-4236-a0b5-f8ed14af6a61",
-      "description": "The agenda for 4/16/24 City Council dated Tuesday, 16 April 2024 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1160",
-      "items": [
-        {
-          "num": "",
-          "title": "The agenda for 4/16/24 City Council dated Tuesday, 16 April 2024  has been archived. Access it here:"
-        },
-        {
-          "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1160"
-        }
-      ],
+      "description": "The agenda for 4/16/24 City Council dated Tuesday, 16 April 2024 has been archived. Access it here: https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1160",
+      "items": [],
       "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1160"
+        "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&amp;clip_id=1160"
       ],
-      "feed_type": "agenda",
+      "feed_type": "minutes",
       "has_minutes": true,
       "minutes_link": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1160",
-      "minutes_title": "4/16/24 City Council - Apr 16, 2024",
-      "minutes_doc_url": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&amp;clip_id=1160"
+      "minutes_title": "4/16/24 City Council - Apr 16, 2024"
     },
     {
       "title": "4/2/24 City Council - Apr 02, 2024",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1159",
+      "link": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1159",
       "date": "2024-04-02",
       "clip_id": "1159",
       "guid": "c91dc1c1-a590-4185-92ec-2f4ff5681dac",
-      "description": "The agenda for 4/2/24 City Council dated Tuesday, 02 April 2024 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1159",
-      "items": [
-        {
-          "num": "",
-          "title": "The agenda for 4/2/24 City Council dated Tuesday, 02 April 2024  has been archived. Access it here:"
-        },
-        {
-          "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1159"
-        }
-      ],
+      "description": "The agenda for 4/2/24 City Council dated Tuesday, 02 April 2024 has been archived. Access it here: https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1159",
+      "items": [],
       "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1159"
+        "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&amp;clip_id=1159"
       ],
-      "feed_type": "agenda",
+      "feed_type": "minutes",
       "has_minutes": true,
       "minutes_link": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1159",
-      "minutes_title": "4/2/24 City Council - Apr 02, 2024",
-      "minutes_doc_url": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&amp;clip_id=1159"
+      "minutes_title": "4/2/24 City Council - Apr 02, 2024"
     },
     {
       "title": "Bidwell Park & Playground Commission - Mar 25, 2024",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1158",
+      "link": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1158",
       "date": "2024-03-25",
       "clip_id": "1158",
       "guid": "134d9d6f-3811-4b8e-bc5e-45731cfd1698",
-      "description": "The agenda for Bidwell Park & Playground Commission dated Monday, 25 March 2024 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1158",
-      "items": [
-        {
-          "num": "",
-          "title": "The agenda for Bidwell Park & Playground Commission dated Monday, 25 March 2024  has been archived. Access it here:"
-        },
-        {
-          "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1158"
-        }
-      ],
+      "description": "The agenda for Bidwell Park & Playground Commission dated Monday, 25 March 2024 has been archived. Access it here: https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1158",
+      "items": [],
       "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1158"
+        "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&amp;clip_id=1158"
       ],
-      "feed_type": "agenda",
+      "feed_type": "minutes",
       "has_minutes": true,
       "minutes_link": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&clip_id=1158",
-      "minutes_title": "Bidwell Park & Playground Commission - Mar 25, 2024",
-      "minutes_doc_url": "https://chico-ca.granicus.com/MinutesViewer.php?view_id=2&amp;clip_id=1158"
+      "minutes_title": "Bidwell Park & Playground Commission - Mar 25, 2024"
     },
     {
       "title": "3/19/24 City Council - Mar 19, 2024",
@@ -3397,9 +3392,9 @@
     }
   ],
   "bills": [],
-  "last_updated": "2026-11-30T23:55:47.466115+00:00",
-  "last_items_hash": "6866bc11f1b01cdf",
-  "changed": false,
+  "last_updated": "2026-12-02T08:30:41.498843+00:00",
+  "last_items_hash": "327ccd2aa0d08483",
+  "changed": true,
   "prev_bill_ids": [
     "3f677737fe",
     "111e9bf6d5",
@@ -3583,7 +3578,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:33:35.831344+00:00",
-      "updated_at": "2026-11-30T01:50:39.057843+00:00"
+      "updated_at": "2026-12-02T08:32:24.896447+00:00"
     },
     {
       "bill_id": "ocd-bill/9c4a4649-fe4f-420d-8347-7d5bd4a3e649",
@@ -3605,7 +3600,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:33:45.655364+00:00",
-      "updated_at": "2026-11-30T01:50:40.830375+00:00"
+      "updated_at": "2026-12-02T08:32:26.557096+00:00"
     },
     {
       "bill_id": "ocd-bill/7a4449fe-5de1-4821-8068-f4835984b42d",
@@ -3627,7 +3622,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:34:11.430150+00:00",
-      "updated_at": "2026-11-30T01:50:42.589897+00:00"
+      "updated_at": "2026-12-02T08:32:28.274838+00:00"
     },
     {
       "bill_id": "ocd-bill/cff7abbd-56d6-4ac0-87af-0accebb14159",
@@ -3649,7 +3644,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:09:27.303484+00:00",
-      "updated_at": "2026-11-30T01:50:44.361274+00:00"
+      "updated_at": "2026-12-02T08:32:29.934743+00:00"
     },
     {
       "bill_id": "ocd-bill/02784d78-14b8-4ad0-9765-dee5d29f9ce9",
@@ -3671,7 +3666,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:09:36.124654+00:00",
-      "updated_at": "2026-11-30T01:50:46.132611+00:00"
+      "updated_at": "2026-12-02T08:32:31.581677+00:00"
     },
     {
       "bill_id": "ocd-bill/ea820f2b-3e5d-4465-a47d-a4972b279a10",
@@ -3693,7 +3688,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:10:50.653812+00:00",
-      "updated_at": "2026-11-30T01:50:47.920582+00:00"
+      "updated_at": "2026-12-02T08:32:33.419046+00:00"
     },
     {
       "bill_id": "ocd-bill/8f502de8-d0d0-4128-97db-20fa3fcd8020",
@@ -3715,7 +3710,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:10:59.573026+00:00",
-      "updated_at": "2026-11-30T01:51:04.923841+00:00"
+      "updated_at": "2026-12-02T08:32:35.158781+00:00"
     },
     {
       "bill_id": "ocd-bill/ef97f7c9-2879-4560-b107-c79d6ceebf0e",
@@ -3737,7 +3732,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:11:08.498571+00:00",
-      "updated_at": "2026-11-30T01:51:06.663644+00:00"
+      "updated_at": "2026-12-02T08:32:36.814516+00:00"
     },
     {
       "bill_id": "ocd-bill/fb70803c-2a12-426d-80a0-a9ec5b97d6af",
@@ -3759,7 +3754,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:34:56.277616+00:00",
-      "updated_at": "2026-11-30T01:51:08.875508+00:00"
+      "updated_at": "2026-12-02T08:32:38.584115+00:00"
     },
     {
       "bill_id": "ocd-bill/6839febe-208a-496a-98d0-63e5df01e201",
@@ -3781,7 +3776,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:35:05.166991+00:00",
-      "updated_at": "2026-11-30T01:51:10.705763+00:00"
+      "updated_at": "2026-12-02T08:32:41.029575+00:00"
     },
     {
       "bill_id": "ocd-bill/e1e28dc1-829e-49dd-b3b9-7d1395195963",
@@ -3803,7 +3798,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:35:14.092791+00:00",
-      "updated_at": "2026-11-30T01:51:12.481321+00:00"
+      "updated_at": "2026-12-02T08:33:28.211050+00:00"
     },
     {
       "bill_id": "ocd-bill/d8261f1e-bd17-4629-9411-baf6e121e1b9",
@@ -3825,7 +3820,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:35:22.835486+00:00",
-      "updated_at": "2026-11-30T01:51:14.251340+00:00"
+      "updated_at": "2026-12-02T08:33:29.896021+00:00"
     },
     {
       "bill_id": "ocd-bill/b7d7006b-cbce-4f7d-9ced-da6a7e19dc0b",
@@ -3847,7 +3842,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:35:31.592375+00:00",
-      "updated_at": "2026-11-30T01:51:16.041239+00:00"
+      "updated_at": "2026-12-02T08:33:31.545481+00:00"
     },
     {
       "bill_id": "ocd-bill/cf4e99b8-54a9-4469-8e74-032afcc42807",
@@ -3869,7 +3864,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:35:40.511690+00:00",
-      "updated_at": "2026-11-30T01:51:17.804921+00:00"
+      "updated_at": "2026-12-02T08:33:33.248580+00:00"
     },
     {
       "bill_id": "ocd-bill/8de82862-6547-49ff-97d8-3f8afc66416d",
@@ -3891,7 +3886,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-27T23:35:49.365222+00:00",
-      "updated_at": "2026-11-30T01:51:19.550952+00:00"
+      "updated_at": "2026-12-02T08:33:34.962771+00:00"
     },
     {
       "bill_id": "ocd-bill/4f85f996-f2b4-4bba-9e79-dafe03784b49",
@@ -3913,7 +3908,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:11:19.232215+00:00",
-      "updated_at": "2026-11-30T01:51:21.318375+00:00"
+      "updated_at": "2026-12-02T08:33:36.615780+00:00"
     },
     {
       "bill_id": "ocd-bill/e0e1a2f9-69cf-472e-96ec-130d84843a55",
@@ -3935,7 +3930,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:11:28.090298+00:00",
-      "updated_at": "2026-11-30T01:52:08.603894+00:00"
+      "updated_at": "2026-12-02T08:33:38.297798+00:00"
     },
     {
       "bill_id": "ocd-bill/1548d225-d042-4c01-b41b-2f3f00219f2a",
@@ -3957,7 +3952,7 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:11:39.034060+00:00",
-      "updated_at": "2026-11-30T01:52:10.359271+00:00"
+      "updated_at": "2026-12-02T08:33:39.926320+00:00"
     },
     {
       "bill_id": "ocd-bill/f22db23a-f3da-428a-a372-108ee965d333",
@@ -3979,9 +3974,9 @@
       "rep_vote_notes": {},
       "timeline": [],
       "flagged_at": "2026-10-31T23:11:53.903570+00:00",
-      "updated_at": "2026-11-30T01:52:12.099181+00:00"
+      "updated_at": "2026-12-02T08:33:41.578158+00:00"
     }
   ],
-  "legislation_last_updated": "2026-11-30T01:52:12.099228+00:00",
+  "legislation_last_updated": "2026-12-02T08:33:41.578204+00:00",
   "legislation_flagged_count": 19
 }
