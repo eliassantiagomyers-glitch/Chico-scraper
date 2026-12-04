@@ -1,24 +1,24 @@
 {
   "meetings": [
     {
-      "title": "Test Meeting New Event - Dec 01, 2026",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1361",
-      "date": "2026-12-01",
-      "clip_id": "1361",
-      "guid": "1c0e61ca-f122-48de-a840-71808f6e6a00",
-      "description": "The agenda for Test Meeting New Event dated Tuesday, 01 December 2026 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1361",
+      "title": "Planning Commission Meeting - Dec 03, 2026",
+      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1363",
+      "date": "2026-12-03",
+      "clip_id": "1363",
+      "guid": "7356497f-3e32-4fcf-8f16-4e45fd86d362",
+      "description": "The agenda for Planning Commission Meeting dated Thursday, 03 December 2026 has been archived. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1363",
       "items": [
         {
           "num": "",
-          "title": "The agenda for Test Meeting New Event dated Tuesday, 01 December 2026  has been archived. Access it here:"
+          "title": "The agenda for Planning Commission Meeting dated Thursday, 03 December 2026  has been archived. Access it here:"
         },
         {
           "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1361"
+          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1363"
         }
       ],
       "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1361"
+        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1363"
       ],
       "feed_type": "agenda",
       "has_minutes": false,
@@ -69,31 +69,6 @@
       ],
       "doc_urls": [
         "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=1360"
-      ],
-      "feed_type": "agenda",
-      "has_minutes": false,
-      "minutes_link": null,
-      "minutes_title": null
-    },
-    {
-      "title": "Planning Commission Meeting - Dec 03, 2026",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1094",
-      "date": "2026-11-24",
-      "clip_id": null,
-      "guid": "c2a943a2-8033-45bb-84c6-2ffbcebbd1a5",
-      "description": "The agenda for Planning Commission Meeting dated Thursday, 03 December 2026 has been published. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1094",
-      "items": [
-        {
-          "num": "",
-          "title": "The agenda for Planning Commission Meeting dated Thursday, 03 December 2026  has been published. Access it here:"
-        },
-        {
-          "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1094"
-        }
-      ],
-      "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1094"
       ],
       "feed_type": "agenda",
       "has_minutes": false,
@@ -3392,9 +3367,9 @@
     }
   ],
   "bills": [],
-  "last_updated": "2026-12-03T13:07:22.073654+00:00",
-  "last_items_hash": "327ccd2aa0d08483",
-  "changed": false,
+  "last_updated": "2026-12-04T10:06:37.137164+00:00",
+  "last_items_hash": "e8128280b6e265d6",
+  "changed": true,
   "prev_bill_ids": [
     "3f677737fe",
     "111e9bf6d5",
