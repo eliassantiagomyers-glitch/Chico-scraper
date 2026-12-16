@@ -1,31 +1,6 @@
 {
   "meetings": [
     {
-      "title": "12/15/26 City Council Meeting - Dec 15, 2026",
-      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1296",
-      "date": "2026-12-11",
-      "clip_id": null,
-      "guid": "3074b984-9589-4f3c-a15a-827617b0b795",
-      "description": "The agenda for 12/15/26 City Council Meeting dated Tuesday, 15 December 2026 has been published. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1296",
-      "items": [
-        {
-          "num": "",
-          "title": "The agenda for 12/15/26 City Council Meeting dated Tuesday, 15 December 2026  has been published. Access it here:"
-        },
-        {
-          "num": "",
-          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1296"
-        }
-      ],
-      "doc_urls": [
-        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1296"
-      ],
-      "feed_type": "agenda",
-      "has_minutes": false,
-      "minutes_link": null,
-      "minutes_title": null
-    },
-    {
       "title": "Planning Commission Meeting - Dec 03, 2026",
       "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1363",
       "date": "2026-12-03",
@@ -3392,9 +3367,9 @@
     }
   ],
   "bills": [],
-  "last_updated": "2026-12-15T08:18:57.774962+00:00",
-  "last_items_hash": "04961641206f0b62",
-  "changed": false,
+  "last_updated": "2026-12-16T04:56:31.595782+00:00",
+  "last_items_hash": "e8128280b6e265d6",
+  "changed": true,
   "prev_bill_ids": [
     "3f677737fe",
     "111e9bf6d5",
