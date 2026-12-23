@@ -1,6 +1,31 @@
 {
   "meetings": [
     {
+      "title": "1/5/27 City Council Meeting - Jan 05, 2027",
+      "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1297",
+      "date": "2026-12-22",
+      "clip_id": null,
+      "guid": "bf17aa53-2630-4506-9af5-7bf34c370463",
+      "description": "The agenda for 1/5/27 City Council Meeting dated Tuesday, 05 January 2027 has been published. Access it here: https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1297",
+      "items": [
+        {
+          "num": "",
+          "title": "The agenda for 1/5/27 City Council Meeting dated Tuesday, 05 January 2027  has been published. Access it here:"
+        },
+        {
+          "num": "",
+          "title": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&event_id=1297"
+        }
+      ],
+      "doc_urls": [
+        "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1297"
+      ],
+      "feed_type": "agenda",
+      "has_minutes": false,
+      "minutes_link": null,
+      "minutes_title": null
+    },
+    {
       "title": "12/15/26 City Council Meeting - Dec 15, 2026",
       "link": "https://chico-ca.granicus.com/AgendaViewer.php?view_id=2&clip_id=1365",
       "date": "2026-12-15",
@@ -3382,9 +3407,9 @@
     }
   ],
   "bills": [],
-  "last_updated": "2026-12-22T17:51:03.041501+00:00",
-  "last_items_hash": "4a552eeb21441b87",
-  "changed": false,
+  "last_updated": "2026-12-23T00:11:16.341968+00:00",
+  "last_items_hash": "5778d682b4f701cd",
+  "changed": true,
   "prev_bill_ids": [
     "3f677737fe",
     "111e9bf6d5",
